@@ -1,16 +1,30 @@
 {
   "name": "irctc-clone",
   "version": "1.0.0",
-  "description": "IRCTC Clone with Railway Management System",
+  "description": "IRCTC Clone with Railway Management System + Object Detection System",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "detect": "node app.js",
+    "test-detection": "node app.js samples/test_input.jpg samples/test_output.jpg"
   },
+  "keywords": [
+    "object-detection",
+    "tensorflow",
+    "ssd",
+    "mobilenet",
+    "computer-vision",
+    "deep-learning"
+  ],
   "dependencies": {
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "@tensorflow/tfjs-node": "^4.22.0",
     "body-parser": "^1.20.2",
+    "canvas": "^3.2.0",
     "cors": "^2.8.5",
-    "express": "^4.18.2"
+    "express": "^4.18.2",
+    "multer": "^2.0.2"
   },
   "devDependencies": {
     "nodemon": "^3.0.2"
